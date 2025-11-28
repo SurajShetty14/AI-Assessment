@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --mint-50: #E8FAF0;
+    --mint-100: #C9F4D4;
+    --mint-200: #B0EFC0;
+    --mint-300: #9DE8B0;
+    --mint-400: #A8E8BC;
+    
+    --text-primary: #1E5A3B;
+    --text-secondary: #2D7A52;
+    --text-subtle: #4A9A6A;
+  }
+
+  body {
+    @apply bg-white text-text-primary antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
